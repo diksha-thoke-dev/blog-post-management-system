@@ -31,3 +31,9 @@ App will run on http://localhost:5173
 
 ## Author
 Diksha Thoke
+
+! [Home Page](home.png)
+
+! [Create Post](create.png)
+
+! [View Post](view.png)
