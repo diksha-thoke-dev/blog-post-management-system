@@ -1,7 +1,6 @@
 const express = require('express');
 const mongoose = require('mongoose');
 const cors = require('cors');
-const { MongoMemoryServer } = require('mongodb-memory-server');
 require('dotenv').config();
 
 const app = express();
@@ -9,8 +8,8 @@ app.use(cors());
 app.use(express.json());
 
 async function startServer() {
-  const mongoServer = await MongoMemoryServer.create();
-  const uri = mongoServer.getUri();
+
+  const uri = process.env.MONGO_URI;
   await mongoose.connect(uri);
   console.log('MongoDB Connected');
 
