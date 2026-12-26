@@ -1,6 +1,7 @@
 # React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+This project uses react and vite to create a fast and responsive web application.
+vite helps run the application during development and updates changes quickly.
 
 Currently, two official plugins are available:
 
